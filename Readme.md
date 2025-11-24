@@ -13,8 +13,8 @@
 ## 🖥️ Deployment
 The app is deployed on **GitHub Pages / Netlify**.  
 
-🔗 **Live Demo**: (https://weatherworldsearch.netlify.app/)
-🔗 **GitHub Repository**: (https://github.com/Adityanshu45/Weather-Application) 
+🔗 **Live Demo**: (https://aquamarine-biscuit-d2700b.netlify.app/)
+🔗 **GitHub Repository**: (https://github.com/alok291132/Weather-App) 
 
 ---
 
@@ -41,7 +41,7 @@ The app is deployed on **GitHub Pages / Netlify**.
 ---
 
 ## 👨‍💻 Author
-**Aditya Chaudhary**  
+**Alok Chaudhary**  
 BN College Of Engineering And Technology – CSE (AI & ML)  
 
 ---
